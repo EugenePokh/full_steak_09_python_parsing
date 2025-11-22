@@ -1,0 +1,11 @@
+Занятие 11
+10. Парсинг с сайтов с помощью Python
+10.1.
+pip install playwright //установка Playwright
+
+playwright install firefox //установка браузеров (выполнить после установки playwright)
+playwright install //или для всех браузеров
+
+10.2. Playwright vs BeautifulSoup
+Playwright эмулирует реальный браузер, подходит для JavaScript-сайтов
+BeautifulSoup только парсит HTML, быстрее но не работает с JS
